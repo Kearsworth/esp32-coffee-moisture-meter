@@ -1,0 +1,7 @@
+# OS / editor
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
+# Arduino build output
+build/
